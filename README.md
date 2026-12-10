@@ -69,6 +69,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/MohdAzmuddin/sql-25-main/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/MohdAzmuddin/sql-25-main/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/MohdAzmuddin/sql-25-main/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/MohdAzmuddin/sql-25-main/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/MohdAzmuddin/sql-25-main/tree/main/2455-average-value-of-even-numbers-that-are-divisible-by-three/) | Easy |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/MohdAzmuddin/sql-25-main/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/MohdAzmuddin/sql-25-main/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
@@ -115,6 +116,7 @@
 | [1512-number-of-good-pairs](https://github.com/MohdAzmuddin/sql-25-main/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/MohdAzmuddin/sql-25-main/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/MohdAzmuddin/sql-25-main/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/MohdAzmuddin/sql-25-main/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2540-minimum-common-value](https://github.com/MohdAzmuddin/sql-25-main/tree/main/2540-minimum-common-value/) | Easy |
 | [2549-count-distinct-numbers-on-board](https://github.com/MohdAzmuddin/sql-25-main/tree/main/2549-count-distinct-numbers-on-board/) | Easy |
 | [3295-report-spam-message](https://github.com/MohdAzmuddin/sql-25-main/tree/main/3295-report-spam-message/) | Medium |
@@ -306,6 +308,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/MohdAzmuddin/sql-25-main/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2169-count-operations-to-obtain-zero](https://github.com/MohdAzmuddin/sql-25-main/tree/main/2169-count-operations-to-obtain-zero/) | Easy |
 | [2180-count-integers-with-even-digit-sum](https://github.com/MohdAzmuddin/sql-25-main/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/MohdAzmuddin/sql-25-main/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2549-count-distinct-numbers-on-board](https://github.com/MohdAzmuddin/sql-25-main/tree/main/2549-count-distinct-numbers-on-board/) | Easy |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/MohdAzmuddin/sql-25-main/tree/main/3264-final-array-state-after-k-multiplication-operations-i/) | Easy |
 | [3360-stone-removal-game](https://github.com/MohdAzmuddin/sql-25-main/tree/main/3360-stone-removal-game/) | Easy |
