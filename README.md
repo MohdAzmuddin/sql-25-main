@@ -125,6 +125,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0009-palindrome-number](https://github.com/MohdAzmuddin/sql-25-main/tree/main/0009-palindrome-number/) | Easy |
 | [0070-climbing-stairs](https://github.com/MohdAzmuddin/sql-25-main/tree/main/0070-climbing-stairs/) | Easy |
 | [0172-factorial-trailing-zeroes](https://github.com/MohdAzmuddin/sql-25-main/tree/main/0172-factorial-trailing-zeroes/) | Medium |
 | [0202-happy-number](https://github.com/MohdAzmuddin/sql-25-main/tree/main/0202-happy-number/) | Easy |
