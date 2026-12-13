@@ -278,6 +278,7 @@
 | [0551-student-attendance-record-i](https://github.com/MohdAzmuddin/sql-25-main/tree/main/0551-student-attendance-record-i/) | Easy |
 | [0647-palindromic-substrings](https://github.com/MohdAzmuddin/sql-25-main/tree/main/0647-palindromic-substrings/) | Medium |
 | [0709-to-lower-case](https://github.com/MohdAzmuddin/sql-25-main/tree/main/0709-to-lower-case/) | Easy |
+| [1844-replace-all-digits-with-characters](https://github.com/MohdAzmuddin/sql-25-main/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/MohdAzmuddin/sql-25-main/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/MohdAzmuddin/sql-25-main/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/MohdAzmuddin/sql-25-main/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
