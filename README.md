@@ -171,6 +171,7 @@
 | [2651-calculate-delayed-arrival-time](https://github.com/MohdAzmuddin/sql-25-main/tree/main/2651-calculate-delayed-arrival-time/) | Easy |
 | [2652-sum-multiples](https://github.com/MohdAzmuddin/sql-25-main/tree/main/2652-sum-multiples/) | Easy |
 | [2806-account-balance-after-rounded-purchase](https://github.com/MohdAzmuddin/sql-25-main/tree/main/2806-account-balance-after-rounded-purchase/) | Easy |
+| [2894-divisible-and-non-divisible-sums-difference](https://github.com/MohdAzmuddin/sql-25-main/tree/main/2894-divisible-and-non-divisible-sums-difference/) | Easy |
 | [3024-type-of-triangle](https://github.com/MohdAzmuddin/sql-25-main/tree/main/3024-type-of-triangle/) | Easy |
 | [3099-harshad-number](https://github.com/MohdAzmuddin/sql-25-main/tree/main/3099-harshad-number/) | Easy |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/MohdAzmuddin/sql-25-main/tree/main/3264-final-array-state-after-k-multiplication-operations-i/) | Easy |
